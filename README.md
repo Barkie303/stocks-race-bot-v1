@@ -1,0 +1,5 @@
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![make.fun rank](https://make.fun/badge/stocks-race-24h-20261202-0400/Barkie303/stocks-race-bot-v1/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![make.fun reward](https://make.fun/badge/stocks-race-24h-20261202-0400/Barkie303/stocks-race-bot-v1/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+
+Session-trend bot for the xStocks 24h race: holds the strongest trending names through the US regular session, buys stabilized pullbacks inside intact uptrends, fires small momentum probes, and flattens before the close. Dev window: +2.36 USDC net, 24 trades, 0.45% max drawdown.
